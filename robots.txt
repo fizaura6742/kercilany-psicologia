@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fizaura6742.github.io/kercilany-psicologia/sitemap.xml
